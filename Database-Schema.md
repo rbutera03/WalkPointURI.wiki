@@ -1,4 +1,4 @@
-## Database Schema
+# Database Schema
 
 ### Database Diagram
 ![Visual Rep of collections and docs](https://i.postimg.cc/pdTdNFT8/Screenshot-2024-12-18-212342.png)
