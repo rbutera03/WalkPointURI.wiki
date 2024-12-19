@@ -9,16 +9,16 @@ Each collection and document within Firestore is structured as follows:
 - Collection 2: Routes
 - Collection 3: Buildings
 
-### Firestore Database Documentation
+# Firestore Database Documentation
 ## Collections Overview
 
-The database consists of three main collections: users, routes, and buildings. These collections work together to support user authentication, route management, and building location data.
+### The database consists of three main collections: users, routes, and buildings. These collections work together to support user authentication, route management, and building location data.
 
-### Collection Schemas
+# Collection Schemas
 
 ## Users Collection
 
-# Fields:
+### Fields:
 
 * email (string): User's email address
 * display_name (string): User's displayed name
@@ -34,7 +34,7 @@ The database consists of three main collections: users, routes, and buildings. T
 
 ## Routes Collection
 
-# Fields:
+### Fields:
 
 * start (string): Starting building name
 * end (string): Destination building name
