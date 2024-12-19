@@ -12,13 +12,11 @@ Each collection and document within Firestore is structured as follows:
 ### Firestore Database Documentation
 ## Collections Overview
 
-# The database consists of three main collections: users, routes, and buildings. These collections work together to support user authentication, route management, and building location data.
+The database consists of three main collections: users, routes, and buildings. These collections work together to support user authentication, route management, and building location data.
 
 ### Collection Schemas
 
 ## Users Collection
-
-# Stores authenticated user information and profile data.
 
 # Fields:
 
@@ -63,7 +61,6 @@ Each collection and document within Firestore is structured as follows:
 * One-to-many relationship
 * Each route document contains a reference to its owner in the users collection via userID
 * Routes can be queried by userID to get all routes for a specific user
-
 
 2. Buildings → Routes
 
