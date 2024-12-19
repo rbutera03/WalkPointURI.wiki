@@ -13,6 +13,14 @@ This page of the wiki outlines the Web APIs and our cloud functions. It includes
           -access_token: The Mapbox API token
 
 
+**Time API**<br />
+-Endpoint 1: https://timeapi.io/api/time/current/zone<br />
+-Purpose: Fetches the current time for a specified time zone.<br />
+-Request Method: GET<br />
+-Parameters: 
+          -timeZone: Specifies the time zone. (Example: America/New_York)
+
+
 ### Request and Response Formats<br />
 _Headers, parameters, and JSON schemas for each endpoint._<br />
 **Mapbox Directions API**<br />
