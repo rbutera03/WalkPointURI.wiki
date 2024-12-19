@@ -1,7 +1,7 @@
 ## Database Schema
 
 ### Database Diagram
-(Add a visual representation of the Firestore collections and documents here.)
+![Visual Rep of collections and docs](https://i.postimg.cc/pdTdNFT8/Screenshot-2024-12-18-212342.png)
 
 ### Collections and Documents
 Each collection and document within Firestore is structured as follows:
