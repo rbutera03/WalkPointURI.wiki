@@ -14,7 +14,7 @@ This page of the wiki outlines the Web APIs and our cloud functions. It includes
 
 
 **Time API**<br />
--Endpoint 1: https://timeapi.io/api/time/current/zone<br />
+-Endpoint 2: https://timeapi.io/api/time/current/zone<br />
 -Purpose: Fetches the current time for a specified time zone.<br />
 -Request Method: GET<br />
 -Parameters: 
