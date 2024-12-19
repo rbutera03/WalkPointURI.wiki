@@ -1,6 +1,6 @@
 ## API Documentation
 
-This page of the wiki outlines the Web APIs and our cloud functions. It includes details about API endpoints, request/response formats, and authentication mechanisms.
+This page of the wiki outlines the Web APIs and our cloud functions. It includes details about API endpoints, request/response formats, and authentication mechanisms.<br />
 
 ### API Endpoints
 
@@ -47,4 +47,9 @@ Format: JSON
 ```
 
 ### Authentication
+Mapbox Directions API:
+Mechanism: API Key
+Details:
+    The widget uses a Mapbox Access Token (mapboxToken) embedded in the widget.
+    Tokens are managed within the application securely, ensuring proper access controls to prevent unauthorized usage.
 The app uses email/password for user authentication and manages API keys.
