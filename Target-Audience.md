@@ -17,7 +17,7 @@ University of Rhode Island (URI) students and campus visitors.
    - **New/First-Year Students**:  
      - Navigating the campus can be daunting for newcomers. The app’s free map and schedule-based route guidance eliminate confusion, allowing students to confidently locate classrooms, dining halls, and study spaces.  
 
-### 2. **Campus Visitors**  
+### 2. **Campus Visitors and the Primary Focuses**  
    - **Prospective Students and Families**:  
      - Visitors on campus tours can use the app to familiarize themselves with building locations and points of interest, enhancing their experience without needing physical maps or tour guides.  
    
