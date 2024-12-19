@@ -77,6 +77,3 @@ Each collection and document within Firestore is structured as follows:
 * Routes are always associated with a single user through the document reference
 * Building names serve as the linking key between buildings and routes
 * Coordinate data is duplicated in routes for performance optimization
-
-### JSON Schema
-Standard JSON schema per 305Soft guidelines.
