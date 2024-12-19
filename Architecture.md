@@ -1,10 +1,7 @@
 ## Architecture
 
-
-![FE/BE Architecture Diagram](https://postimg.cc/LJs22zD7)
-
 ### Architecture Diagram
-(Insert your architecture diagram here.)
+![FE/BE Architecture Diagram](https://postimg.cc/LJs22zD7)
 
 ### Frontend Architecture
 The frontend of WalkPointURI is built with Dart/Flutter and Flutter Flow, focusing on modular components for a user-friendly experience.
