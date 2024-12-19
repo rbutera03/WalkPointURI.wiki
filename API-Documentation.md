@@ -4,7 +4,7 @@ This page of the wiki outlines the Web APIs and our cloud functions. It includes
 
 ### API Endpoints
 
-Mapbox Directions API
+**Mapbox Directions API**<br />
 -Endpoint 1: https://api.mapbox.com/directions/v5/mapbox/walking/{start_lng},{start_lat};{end_lng},{end_lat}<br />
 -Purpose: Fetches walking route data between a starting point and an ending point.<br />
 -Request Method: GET<br />
@@ -14,8 +14,8 @@ Mapbox Directions API
 
 
 ### Request and Response Formats<br />
-Headers, parameters, and JSON schemas for each endpoint.<br />
-Mapbox Directions API<br />
+_Headers, parameters, and JSON schemas for each endpoint._<br />
+**Mapbox Directions API**<br />
 -Method: GET<br />
 -Headers: None Required<br />
 -Query Parameters:<br />
@@ -47,7 +47,7 @@ Format: JSON
 ```
 
 ### Authentication
-Mapbox Directions API:<br />
+**Mapbox Directions API:**<br />
 Mechanism: API Key<br />
 Details:<br />
     The widget uses a Mapbox Access Token (mapboxToken) embedded in the widget.<br />
