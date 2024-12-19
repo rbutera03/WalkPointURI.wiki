@@ -87,3 +87,6 @@ Mechanism: API Key<br />
 Details:<br />
     The widget uses a Mapbox Access Token (mapboxToken) embedded in the widget.<br />
     Tokens are managed within the application securely, ensuring proper access controls to prevent unauthorized usage.<br />
+
+**Time API:**<br />
+No authentication required.
