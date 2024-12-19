@@ -53,6 +53,33 @@ Format: JSON
 }
 
 ```
+**Time API**<br />
+-Method: GET<br />
+-Headers: None Required<br />
+-Query Parameters:<br />
+```
+GET https://timeapi.io/api/time/current/zone?timeZone=America%2FNew_York
+
+```
+-Response:  
+Format: JSON  
+```
+{
+  "year": 2024,
+  "month": 12,
+  "day": 18,
+  "hour": 22,
+  "minute": 33,
+  "seconds": 44,
+  "milliSeconds": 209,
+  "dateTime": "2024-12-18T22:33:44.2095842",
+  "date": "12/18/2024",
+  "time": "22:33",
+  "timeZone": "America/New_York",
+  "dayOfWeek": "Wednesday",
+  "dstActive": false
+}
+```
 
 ### Authentication
 **Mapbox Directions API:**<br />
