@@ -36,8 +36,6 @@ Each collection and document within Firestore is structured as follows:
 
 ## Routes Collection
 
-# Contains route information linking buildings and users.
-
 # Fields:
 
 * start (string): Starting building name
@@ -51,8 +49,6 @@ Each collection and document within Firestore is structured as follows:
 * endLng (double): Destination longitude
 
 ## Buildings Collection
-
-# Stores location data for all buildings.
 
 # Fields:
 
