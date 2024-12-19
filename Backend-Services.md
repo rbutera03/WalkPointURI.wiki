@@ -3,7 +3,7 @@
 ### Authentication
 
 * Firebase Authentication integrates with FlutterFlow to handle user sign-in and account management
-* Supports multiple authentication methods including email/password, Google, Apple, and phone number verification
+* Supports multiple authentication methods including email/password, Google, and phone number verification
 * Manages user sessions and secure token handling automatically
 * FlutterFlow provides pre-built UI components and flows for auth screens
 
