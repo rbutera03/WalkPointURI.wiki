@@ -15,12 +15,11 @@
 * Document impact on student navigation and campus accessibility
 * Build case studies showing positive impact on student experience
 
-# Supplementary Revenue Streams
-## In App Advertising (Banners, Pop-ups, etc.)
+## Supplementary Revenue Streams
+### In App Advertising (Banners, Pop-ups, etc.)
 
-### Offer optional promotional pins for URI-adjacent businesses
+
 ### Implement unintrusive advertising for campus-relevant services:
-
 1. Campus bookstore promotions
 2. Student housing listings
 3. Local restaurants and cafes
