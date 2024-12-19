@@ -48,7 +48,7 @@ Each collection and document within Firestore is structured as follows:
 
 ## Buildings Collection
 
-# Fields:
+### Fields:
 
 * name (string): Building name
 * lat (double): Building latitude
