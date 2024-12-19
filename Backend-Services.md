@@ -27,6 +27,8 @@
 * Useful for A/B testing, feature flags, and seasonal changes
 * FlutterFlow provides UI to manage remote config parameters and conditions
 
+## Custom Widgets & Custom Functions
+
 ### CustomMapWidget
 
 * Implements dynamic route calculation using the Mapbox Directions API, allowing users to view optimized walking routes on the map. It displays route details, including distance in miles and estimated travel time in minutes.
@@ -39,7 +41,7 @@
 * The getWeatherImagePath function maps specific weather codes to corresponding image URLs or a default fallback image, enabling dynamic weather visualization within the app.
 * The function handles a wide range of weather scenarios, ensuring robust support for different conditions, such as clear skies, drizzle, heavy snow, and thunderstorms, through a structured switch statement.
 
-## getNextRoute64 / getNextRoute66 / getNextRoute69
+### getNextRoute64 / getNextRoute66 / getNextRoute69
 
 * These three functions are the exact same except for different time/day schedules.
 * The functions determines the next available bus time by comparing the current time against a predefined schedule, ensuring timely route information for different days (weekdays, Saturdays, and Sundays).
