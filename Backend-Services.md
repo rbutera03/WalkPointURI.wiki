@@ -12,7 +12,6 @@
 * Firestore security rules control read/write access to your database
 * Rules can be based on user authentication status, user roles, data ownership
 * FlutterFlow helps generate basic security rules but can be customized for more complex permissions
-* Important to follow principle of least privilege - only grant minimum necessary access
 
 ### Metrics/Analytics
 
