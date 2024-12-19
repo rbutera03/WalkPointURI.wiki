@@ -1,14 +1,14 @@
-### WalkPointURI Monetization Strategy
+# WalkPointURI Monetization Strategy
 
 ## Primary Focus: URI Integration
-# University Adoption
+### University Adoption
 
 * Propose integration with URI's existing student services infrastructure
 * Position WalkPointURI as a valuable addition to the university's student safety and accessibility initiatives
 * Seek potential funding or support through URI's technology and student services budgets
 * Explore opportunities for integration with URI's orientation programs for new students
 
-# Student Benefit Focus
+## Student Benefit Focus
 
 * Maintain completely free access for all users to maximize adoption and utility
 * Collect user feedback and usage data to demonstrate value to URI administration
@@ -16,10 +16,10 @@
 * Build case studies showing positive impact on student experience
 
 ## Supplementary Revenue Streams
-# Strategic Advertising
+### Strategic Advertising
 
-# Offer optional promotional pins for URI-adjacent businesses
-# Implement unintrusive advertising for campus-relevant services:
+### Offer optional promotional pins for URI-adjacent businesses
+### Implement unintrusive advertising for campus-relevant services:
 
 1. Campus bookstore promotions
 2. Student housing listings
@@ -27,7 +27,7 @@
 4. Student-focused services
 
 
-# Advertisement Guidelines
+## Advertisement Guidelines
 
 * Strict relevance criteria for all advertisements
 * Focus on student-beneficial services and offers
