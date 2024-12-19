@@ -1,4 +1,5 @@
 ## Architecture
+![FE/BE Architecture Diagram](https://postimg.cc/LJs22zD7)
 
 ### Architecture Diagram
 (Insert your architecture diagram here.)
